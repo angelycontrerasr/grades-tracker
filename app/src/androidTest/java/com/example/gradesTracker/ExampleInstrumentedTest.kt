@@ -1,4 +1,4 @@
-package com.example.lifedashboard
+package com.example.gradesTracker
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

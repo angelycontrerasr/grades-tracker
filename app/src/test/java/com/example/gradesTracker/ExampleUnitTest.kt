@@ -1,4 +1,4 @@
-package com.example.lifedashboard
+package com.example.gradesTracker
 
 import org.junit.Test
 

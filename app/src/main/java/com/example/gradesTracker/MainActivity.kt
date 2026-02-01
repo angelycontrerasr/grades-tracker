@@ -1,4 +1,4 @@
-package com.example.lifedashboard
+package com.example.gradesTracker
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -20,7 +20,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.sp
-import com.example.lifedashboard.ui.theme.LifeDashboardTheme
+import com.example.gradesTracker.ui.theme.LifeDashboardTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

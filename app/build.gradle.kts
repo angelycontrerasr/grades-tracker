@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.lifedashboard"
+    namespace = "com.example.gradesTracker"
     compileSdk {
         version = release(36)
     }

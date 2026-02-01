@@ -1,4 +1,4 @@
-package com.example.lifedashboard.ui.theme
+package com.example.gradesTracker.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
